@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Upload Test</title>
+</head>
+<body>
+  
+    <h2>Upload a file</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" required />
+      <button>Upload single</button>
+    </form>
+
+    <h2>Upload multiple</h2>
+    <form action="/uploads" method="post" enctype="multipart/form-data">
+      <input type="file" name="files" multiple required />
+      <button>Upload multiple</button>
+    </form>
+
+    <p>See <a href="/files">/files</a> for a JSON list.</p>
+  
+</body>
+</html>
